@@ -5,10 +5,10 @@
 class PocketmonPet < Formula
   desc "Pokemon Gold-style desktop pet that grows while you code"
   homepage "https://github.com/leehosu/pocketmon-pet"
-  url "https://github.com/leehosu/pocketmon-pet/releases/download/v0.2.0/Pocketmon-Pet-0.2.0-universal.zip",
+  url "https://github.com/leehosu/pocketmon-pet/releases/download/v0.3.0/Pocketmon-Pet-0.3.0-universal.zip",
       using: :nounzip
-  version "0.2.0"
-  sha256 "d9edda07adc03e033dc4bd5125768dcb4c35c6690eafcc718558eea0c4ca9185"
+  version "0.3.0"
+  sha256 "eaa3df5a634eef0258840e7bd767fedbd7e98efcb9bc3489ea2b898d9757e9f6"
 
   depends_on :macos
 
